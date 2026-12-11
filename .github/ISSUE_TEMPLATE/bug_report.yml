@@ -1,0 +1,27 @@
+name: 🐞 Bug report
+description: Something on the site or in the admin panel doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve **Ultimate Digital Universe**!
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: What did you expect instead? }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce, placeholder: "1. Open /explore\n2. Click …\n3. See error" }
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      options: [Public website, Admin panel, API / server, Local setup (npm run dev), Vercel deployment]
+    validations: { required: true }
+  - type: input
+    id: env
+    attributes: { label: Browser / OS / Node version, placeholder: "Chrome 141 · Windows 11 · Node 22" }
+  - type: textarea
+    id: logs
+    attributes: { label: Logs or screenshots, render: shell }

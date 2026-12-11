@@ -1,0 +1,24 @@
+name: 🔗 Add a resource / report a link
+description: Suggest software for the directory or report a wrong or broken official link
+labels: [content]
+body:
+  - type: markdown
+    attributes:
+      value: "Tip: you can also use **Submit** or **Report broken link** on the website itself. We only list **official** sources: never mirrors, cracks or repacks."
+  - type: input
+    id: name
+    attributes: { label: Resource name }
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes: { label: Official website or download URL, placeholder: "https://" }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options: [Add new resource, Broken link, Wrong link, Wrong category / details]
+    validations: { required: true }
+  - type: textarea
+    id: notes
+    attributes: { label: Notes }

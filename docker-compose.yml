@@ -1,0 +1,32 @@
+# One-command local stack:  docker compose up --build   →  http://localhost:5000
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: udu
+      POSTGRES_PASSWORD: udu_dev_pass
+      POSTGRES_DB: udu
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U udu"]
+      interval: 3s
+      retries: 20
+  app:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      NODE_ENV: production
+      DATABASE_URL: postgres://udu:udu_dev_pass@db:5432/udu
+      JWT_SECRET: ${JWT_SECRET:-please-change-this-secret-in-production-0123456789}
+      CLIENT_URL: http://localhost:5000
+      PUBLIC_SITE_URL: http://localhost:5000
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@example.com}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-ChangeMe!2026}
+      COOKIE_SECURE: "false"
+    ports: ["5000:5000"]
+    volumes: [uploads:/app/server/uploads]
+volumes:
+  pgdata:
+  uploads:

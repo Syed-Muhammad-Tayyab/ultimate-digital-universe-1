@@ -1,0 +1,50 @@
+{
+  "name": "ultimate-digital-universe",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "All-in-one software, games, AI & tools directory \u2014 React + Express + PostgreSQL. Developed by Syed Muhammad Tayyab.",
+  "author": "Syed Muhammad Tayyab",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Syed-Muhammad-Tayyab/ultimate-digital-universe.git"
+  },
+  "homepage": "https://github.com/Syed-Muhammad-Tayyab/ultimate-digital-universe#readme",
+  "bugs": {
+    "url": "https://github.com/Syed-Muhammad-Tayyab/ultimate-digital-universe/issues"
+  },
+  "keywords": [
+    "directory",
+    "software",
+    "games",
+    "ai-tools",
+    "react",
+    "express",
+    "postgresql",
+    "pglite",
+    "vercel",
+    "tailwindcss"
+  ],
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "npm run build -w client",
+    "start": "npm run build && npm start -w server",
+    "test": "npm test -w server",
+    "seed": "npm run seed -w server",
+    "verify-links": "npm run verify-links -w server",
+    "logos": "node scripts/build-logos.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "overrides": {
+    "@vercel/cli-config": {
+      "zod": "^4.6.7"
+    }
+  }
+}

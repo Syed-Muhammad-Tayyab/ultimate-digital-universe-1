@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Ultimate Digital Universe — Developed by Syed Muhammad Tayyab">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf5"/><stop offset=".55" stop-color="#ffedd5"/><stop offset="1" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ea580c"/><stop offset=".5" stop-color="#f97316"/><stop offset="1" stop-color="#f59e0b"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0;0.3 0;-0.3 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="planet" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fff7ed"/><stop offset=".35" stop-color="#fb923c"/><stop offset=".75" stop-color="#ea580c"/><stop offset="1" stop-color="#7c2d12"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#43200814" stroke-width="1"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .float{animation:f 6s ease-in-out infinite}
+      @keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      .spin{transform-origin:1000px 180px;animation:s 14s linear infinite}
+      .spin2{transform-origin:1000px 180px;animation:s 22s linear infinite reverse}
+      @keyframes s{to{transform:rotate(360deg)}}
+      .fade{animation:fd 1.2s ease-out both}
+      .d2{animation-delay:.25s}.d3{animation-delay:.5s}
+      @keyframes fd{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="1000" cy="180" r="120" fill="#f97316" opacity=".35" filter="url(#glow)"/>
+  <!-- orbit system -->
+  <g class="float">
+    <ellipse cx="1000" cy="180" rx="150" ry="46" fill="none" stroke="#ea580c" stroke-opacity=".35" stroke-width="2" transform="rotate(-18 1000 180)"/>
+    <ellipse cx="1000" cy="180" rx="118" ry="118" fill="none" stroke="#ea580c" stroke-opacity=".18" stroke-dasharray="4 8"/>
+    <circle cx="1000" cy="180" r="72" fill="url(#planet)"/>
+    <g class="spin"><circle cx="1118" cy="180" r="9" fill="#f59e0b"/></g>
+    <g class="spin2"><circle cx="1000" cy="62" r="6" fill="#9333ea"/><circle cx="882" cy="180" r="5" fill="#0ea5e9"/></g>
+  </g>
+  <!-- text -->
+  <g class="t">
+    <text x="64" y="70" font-size="17" font-weight="600" fill="#7c4a2d" class="fade">Developed by <tspan fill="#1a1424" font-weight="800">Syed Muhammad Tayyab</tspan></text>
+    <text x="64" y="150" font-size="56" font-weight="800" fill="#1a1424" letter-spacing="-1.5" class="fade d2">Ultimate Digital</text>
+    <text x="64" y="212" font-size="56" font-weight="800" fill="url(#acc)" letter-spacing="-1.5" class="fade d2">Universe</text>
+    <text x="64" y="256" font-size="20" fill="#5b4f63" class="fade d3">Software · Games · AI tools · Dev resources — official links only</text>
+    <g class="fade d3" font-size="14" font-weight="700">
+      <rect x="64" y="282" width="150" height="34" rx="17" fill="#fff" stroke="#ea580c" stroke-opacity=".3"/><text x="139" y="304" text-anchor="middle" fill="#ea580c">335 RESOURCES</text>
+      <rect x="226" y="282" width="140" height="34" rx="17" fill="#fff" stroke="#ea580c" stroke-opacity=".3"/><text x="296" y="304" text-anchor="middle" fill="#ea580c">20 CATEGORIES</text>
+      <rect x="378" y="282" width="170" height="34" rx="17" fill="#fff" stroke="#ea580c" stroke-opacity=".3"/><text x="463" y="304" text-anchor="middle" fill="#ea580c">231 BRAND LOGOS</text>
+      <rect x="560" y="282" width="170" height="34" rx="17" fill="#ea580c"/><text x="645" y="304" text-anchor="middle" fill="#fff">▲ VERCEL READY</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,1157 @@
+{
+ "kali-linux": {
+  "logo": "/logos/kali-linux.svg",
+  "color": "#557C94",
+  "source": "devicon"
+ },
+ "parrot-security-os": {
+  "logo": "/logos/parrot-security-os.svg",
+  "color": "#15E0ED",
+  "source": "simpleicons"
+ },
+ "ubuntu-security": {
+  "logo": "/logos/ubuntu-security.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "wireshark": {
+  "logo": "/logos/wireshark.svg",
+  "color": "#1679A7",
+  "source": "simpleicons"
+ },
+ "metasploit-framework": {
+  "logo": "/logos/metasploit-framework.svg",
+  "color": "#2596CD",
+  "source": "simpleicons"
+ },
+ "burp-suite": {
+  "logo": "/logos/burp-suite.svg",
+  "color": "#FF6633",
+  "source": "devicon"
+ },
+ "hashcat": {
+  "logo": "/logos/hashcat.svg",
+  "color": "#1F2937",
+  "source": "simpleicons"
+ },
+ "snort": {
+  "logo": "/logos/snort.svg",
+  "color": "#F6A7AA",
+  "source": "simpleicons"
+ },
+ "ghidra": {
+  "logo": "/logos/ghidra.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "hack-the-box": {
+  "logo": "/logos/hack-the-box.svg",
+  "color": "#9FEF00",
+  "source": "simpleicons"
+ },
+ "windows-11": {
+  "logo": "/logos/windows-11.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "windows-server": {
+  "logo": "/logos/windows-server.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "ubuntu": {
+  "logo": "/logos/ubuntu.svg",
+  "color": "#E95420",
+  "source": "devicon"
+ },
+ "linux-mint": {
+  "logo": "/logos/linux-mint.svg",
+  "color": "#86BE43",
+  "source": "devicon"
+ },
+ "debian": {
+  "logo": "/logos/debian.svg",
+  "color": "#A81D33",
+  "source": "devicon"
+ },
+ "fedora": {
+  "logo": "/logos/fedora.svg",
+  "color": "#51A2DA",
+  "source": "devicon"
+ },
+ "arch-linux": {
+  "logo": "/logos/arch-linux.svg",
+  "color": "#1793D1",
+  "source": "devicon"
+ },
+ "rocky-linux": {
+  "logo": "/logos/rocky-linux.svg",
+  "color": "#10B981",
+  "source": "devicon"
+ },
+ "macos": {
+  "logo": "/logos/macos.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "android": {
+  "logo": "/logos/android.svg",
+  "color": "#3DDC84",
+  "source": "devicon"
+ },
+ "steam": {
+  "logo": "/logos/steam.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "epic-games-store": {
+  "logo": "/logos/epic-games-store.svg",
+  "color": "#313131",
+  "source": "simpleicons"
+ },
+ "gog-com": {
+  "logo": "/logos/gog-com.svg",
+  "color": "#86328A",
+  "source": "simpleicons"
+ },
+ "playstation": {
+  "logo": "/logos/playstation.svg",
+  "color": "#0070D1",
+  "source": "simpleicons"
+ },
+ "ea-app": {
+  "logo": "/logos/ea-app.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "ubisoft-connect": {
+  "logo": "/logos/ubisoft-connect.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "riot-games": {
+  "logo": "/logos/riot-games.svg",
+  "color": "#EB0029",
+  "source": "simpleicons"
+ },
+ "roblox": {
+  "logo": "/logos/roblox.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "league-of-legends": {
+  "logo": "/logos/league-of-legends.svg",
+  "color": "#C28F2C",
+  "source": "simpleicons"
+ },
+ "valorant": {
+  "logo": "/logos/valorant.svg",
+  "color": "#FA4454",
+  "source": "simpleicons"
+ },
+ "fortnite": {
+  "logo": "/logos/fortnite.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "ea-sports-fc": {
+  "logo": "/logos/ea-sports-fc.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "trackmania": {
+  "logo": "/logos/trackmania.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "grand-theft-auto-v": {
+  "logo": "/logos/grand-theft-auto-v.svg",
+  "color": "#FCAF17",
+  "source": "simpleicons"
+ },
+ "lichess": {
+  "logo": "/logos/lichess.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "chess-com": {
+  "logo": "/logos/chess-com.svg",
+  "color": "#81B64C",
+  "source": "simpleicons"
+ },
+ "retroarch": {
+  "logo": "/logos/retroarch.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "dolphin": {
+  "logo": "/logos/dolphin.svg",
+  "color": "#00AAFF",
+  "source": "simpleicons"
+ },
+ "claude": {
+  "logo": "/logos/claude.svg",
+  "color": "#D97757",
+  "source": "devicon"
+ },
+ "gemini": {
+  "logo": "/logos/gemini.svg",
+  "color": "#8E75B2",
+  "source": "simpleicons"
+ },
+ "perplexity": {
+  "logo": "/logos/perplexity.svg",
+  "color": "#1FB8CD",
+  "source": "simpleicons"
+ },
+ "notebooklm": {
+  "logo": "/logos/notebooklm.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "hugging-face": {
+  "logo": "/logos/hugging-face.svg",
+  "color": "#FFD21E",
+  "source": "devicon"
+ },
+ "elevenlabs": {
+  "logo": "/logos/elevenlabs.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "github-copilot": {
+  "logo": "/logos/github-copilot.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "cursor": {
+  "logo": "/logos/cursor.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "claude-code": {
+  "logo": "/logos/claude-code.svg",
+  "color": "#D97757",
+  "source": "devicon"
+ },
+ "grammarly": {
+  "logo": "/logos/grammarly.svg",
+  "color": "#027E6F",
+  "source": "simpleicons"
+ },
+ "notion-ai": {
+  "logo": "/logos/notion-ai.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "zapier": {
+  "logo": "/logos/zapier.svg",
+  "color": "#FF4F00",
+  "source": "simpleicons"
+ },
+ "n8n": {
+  "logo": "/logos/n8n.svg",
+  "color": "#FF91AC",
+  "source": "devicon"
+ },
+ "suno": {
+  "logo": "/logos/suno.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "todoist": {
+  "logo": "/logos/todoist.svg",
+  "color": "#E44332",
+  "source": "simpleicons"
+ },
+ "photopea": {
+  "logo": "/logos/photopea.svg",
+  "color": "#18A497",
+  "source": "simpleicons"
+ },
+ "google-drive": {
+  "logo": "/logos/google-drive.svg",
+  "color": "#4285F4",
+  "source": "simpleicons"
+ },
+ "clickup": {
+  "logo": "/logos/clickup.svg",
+  "color": "#7B68EE",
+  "source": "simpleicons"
+ },
+ "jira": {
+  "logo": "/logos/jira.svg",
+  "color": "#0052CC",
+  "source": "devicon"
+ },
+ "miro": {
+  "logo": "/logos/miro.svg",
+  "color": "#050038",
+  "source": "simpleicons"
+ },
+ "wetransfer": {
+  "logo": "/logos/wetransfer.svg",
+  "color": "#409FFF",
+  "source": "simpleicons"
+ },
+ "ilovepdf": {
+  "logo": "/logos/ilovepdf.svg",
+  "color": "#E5322D",
+  "source": "simpleicons"
+ },
+ "wolframalpha": {
+  "logo": "/logos/wolframalpha.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "excalidraw": {
+  "logo": "/logos/excalidraw.svg",
+  "color": "#6965DB",
+  "source": "simpleicons"
+ },
+ "visual-studio-code": {
+  "logo": "/logos/visual-studio-code.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "sublime-text": {
+  "logo": "/logos/sublime-text.svg",
+  "color": "#FF9800",
+  "source": "simpleicons"
+ },
+ "neovim": {
+  "logo": "/logos/neovim.svg",
+  "color": "#57A143",
+  "source": "devicon"
+ },
+ "intellij-idea": {
+  "logo": "/logos/intellij-idea.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "visual-studio": {
+  "logo": "/logos/visual-studio.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "pycharm": {
+  "logo": "/logos/pycharm.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "gcc": {
+  "logo": "/logos/gcc.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "git": {
+  "logo": "/logos/git.svg",
+  "color": "#F03C2E",
+  "source": "devicon"
+ },
+ "github-desktop": {
+  "logo": "/logos/github-desktop.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "postman": {
+  "logo": "/logos/postman.svg",
+  "color": "#FF6C37",
+  "source": "devicon"
+ },
+ "insomnia": {
+  "logo": "/logos/insomnia.svg",
+  "color": "#4000BF",
+  "source": "devicon"
+ },
+ "dbeaver": {
+  "logo": "/logos/dbeaver.svg",
+  "color": "#382923",
+  "source": "devicon"
+ },
+ "warp": {
+  "logo": "/logos/warp.svg",
+  "color": "#01A4FF",
+  "source": "simpleicons"
+ },
+ "npm": {
+  "logo": "/logos/npm.svg",
+  "color": "#CB3837",
+  "source": "devicon"
+ },
+ "homebrew": {
+  "logo": "/logos/homebrew.svg",
+  "color": "#FBB040",
+  "source": "devicon"
+ },
+ "chocolatey": {
+  "logo": "/logos/chocolatey.svg",
+  "color": "#80B5E3",
+  "source": "simpleicons"
+ },
+ "github": {
+  "logo": "/logos/github.svg",
+  "color": "#181717",
+  "source": "devicon"
+ },
+ "gitlab": {
+  "logo": "/logos/gitlab.svg",
+  "color": "#FC6D26",
+  "source": "devicon"
+ },
+ "react": {
+  "logo": "/logos/react.svg",
+  "color": "#61DAFB",
+  "source": "devicon"
+ },
+ "vue-js": {
+  "logo": "/logos/vue-js.svg",
+  "color": "#4FC08D",
+  "source": "devicon"
+ },
+ "angular": {
+  "logo": "/logos/angular.svg",
+  "color": "#0F0F11",
+  "source": "devicon"
+ },
+ "svelte": {
+  "logo": "/logos/svelte.svg",
+  "color": "#FF3E00",
+  "source": "devicon"
+ },
+ "express": {
+  "logo": "/logos/express.svg",
+  "color": "#0A0A0A",
+  "source": "devicon"
+ },
+ "django": {
+  "logo": "/logos/django.svg",
+  "color": "#092E20",
+  "source": "devicon"
+ },
+ "laravel": {
+  "logo": "/logos/laravel.svg",
+  "color": "#FF2D20",
+  "source": "devicon"
+ },
+ "next-js": {
+  "logo": "/logos/next-js.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "nuxt": {
+  "logo": "/logos/nuxt.svg",
+  "color": "#00DC82",
+  "source": "devicon"
+ },
+ "tailwind-css": {
+  "logo": "/logos/tailwind-css.svg",
+  "color": "#06B6D4",
+  "source": "devicon"
+ },
+ "bootstrap": {
+  "logo": "/logos/bootstrap.svg",
+  "color": "#7952B3",
+  "source": "devicon"
+ },
+ "shadcn-ui": {
+  "logo": "/logos/shadcn-ui.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "mui": {
+  "logo": "/logos/mui.svg",
+  "color": "#007FFF",
+  "source": "devicon"
+ },
+ "wordpress": {
+  "logo": "/logos/wordpress.svg",
+  "color": "#21759B",
+  "source": "devicon"
+ },
+ "webflow": {
+  "logo": "/logos/webflow.svg",
+  "color": "#146EF5",
+  "source": "devicon"
+ },
+ "framer": {
+  "logo": "/logos/framer.svg",
+  "color": "#0055FF",
+  "source": "simpleicons"
+ },
+ "vercel": {
+  "logo": "/logos/vercel.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "netlify": {
+  "logo": "/logos/netlify.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "cloudflare-pages": {
+  "logo": "/logos/cloudflare-pages.svg",
+  "color": "#F38020",
+  "source": "devicon"
+ },
+ "playwright": {
+  "logo": "/logos/playwright.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "cypress": {
+  "logo": "/logos/cypress.svg",
+  "color": "#69D3A7",
+  "source": "devicon"
+ },
+ "pagespeed-insights": {
+  "logo": "/logos/pagespeed-insights.svg",
+  "color": "#4285F4",
+  "source": "simpleicons"
+ },
+ "davinci-resolve": {
+  "logo": "/logos/davinci-resolve.svg",
+  "color": "#233A51",
+  "source": "simpleicons"
+ },
+ "adobe-premiere-pro": {
+  "logo": "/logos/adobe-premiere-pro.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "kdenlive": {
+  "logo": "/logos/kdenlive.svg",
+  "color": "#527EB2",
+  "source": "simpleicons"
+ },
+ "adobe-after-effects": {
+  "logo": "/logos/adobe-after-effects.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "blender": {
+  "logo": "/logos/blender.svg",
+  "color": "#E87D0D",
+  "source": "devicon"
+ },
+ "obs-studio": {
+  "logo": "/logos/obs-studio.svg",
+  "color": "#302E31",
+  "source": "simpleicons"
+ },
+ "sharex": {
+  "logo": "/logos/sharex.svg",
+  "color": "#2885F1",
+  "source": "simpleicons"
+ },
+ "ffmpeg": {
+  "logo": "/logos/ffmpeg.svg",
+  "color": "#007808",
+  "source": "simpleicons"
+ },
+ "adobe-photoshop": {
+  "logo": "/logos/adobe-photoshop.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "gimp": {
+  "logo": "/logos/gimp.svg",
+  "color": "#8C8073",
+  "source": "devicon"
+ },
+ "adobe-illustrator": {
+  "logo": "/logos/adobe-illustrator.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "inkscape": {
+  "logo": "/logos/inkscape.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "figma": {
+  "logo": "/logos/figma.svg",
+  "color": "#F24E1E",
+  "source": "devicon"
+ },
+ "penpot": {
+  "logo": "/logos/penpot.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "krita": {
+  "logo": "/logos/krita.svg",
+  "color": "#3BABFF",
+  "source": "simpleicons"
+ },
+ "remove-bg": {
+  "logo": "/logos/remove-bg.svg",
+  "color": "#54616C",
+  "source": "simpleicons"
+ },
+ "canva": {
+  "logo": "/logos/canva.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "pfsense": {
+  "logo": "/logos/pfsense.svg",
+  "color": "#212121",
+  "source": "devicon"
+ },
+ "opnsense": {
+  "logo": "/logos/opnsense.svg",
+  "color": "#E44A20",
+  "source": "devicon"
+ },
+ "wireguard": {
+  "logo": "/logos/wireguard.svg",
+  "color": "#88171A",
+  "source": "devicon"
+ },
+ "proton-vpn": {
+  "logo": "/logos/proton-vpn.svg",
+  "color": "#66DEB1",
+  "source": "simpleicons"
+ },
+ "openvpn": {
+  "logo": "/logos/openvpn.svg",
+  "color": "#EA7E20",
+  "source": "simpleicons"
+ },
+ "tailscale": {
+  "logo": "/logos/tailscale.svg",
+  "color": "#242424",
+  "source": "simpleicons"
+ },
+ "anydesk": {
+  "logo": "/logos/anydesk.svg",
+  "color": "#EF443B",
+  "source": "simpleicons"
+ },
+ "putty": {
+  "logo": "/logos/putty.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "cloudflare-1-1-1-1": {
+  "logo": "/logos/cloudflare-1-1-1-1.svg",
+  "color": "#F38020",
+  "source": "simpleicons"
+ },
+ "cloudflare": {
+  "logo": "/logos/cloudflare.svg",
+  "color": "#F38020",
+  "source": "devicon"
+ },
+ "webmin": {
+  "logo": "/logos/webmin.svg",
+  "color": "#7DA0D0",
+  "source": "simpleicons"
+ },
+ "cockpit": {
+  "logo": "/logos/cockpit.svg",
+  "color": "#2A7AE2",
+  "source": "simpleicons"
+ },
+ "whatsapp": {
+  "logo": "/logos/whatsapp.svg",
+  "color": "#25D366",
+  "source": "simpleicons"
+ },
+ "telegram": {
+  "logo": "/logos/telegram.svg",
+  "color": "#26A5E4",
+  "source": "simpleicons"
+ },
+ "discord": {
+  "logo": "/logos/discord.svg",
+  "color": "#5865F2",
+  "source": "simpleicons"
+ },
+ "slack": {
+  "logo": "/logos/slack.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "zoom": {
+  "logo": "/logos/zoom.svg",
+  "color": "#0B5CFF",
+  "source": "simpleicons"
+ },
+ "google-meet": {
+  "logo": "/logos/google-meet.svg",
+  "color": "#00897B",
+  "source": "simpleicons"
+ },
+ "signal": {
+  "logo": "/logos/signal.svg",
+  "color": "#3B45FD",
+  "source": "simpleicons"
+ },
+ "x": {
+  "logo": "/logos/x.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "linkedin": {
+  "logo": "/logos/linkedin.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "instagram": {
+  "logo": "/logos/instagram.svg",
+  "color": "#FF0069",
+  "source": "simpleicons"
+ },
+ "reddit": {
+  "logo": "/logos/reddit.svg",
+  "color": "#FF4500",
+  "source": "simpleicons"
+ },
+ "discourse": {
+  "logo": "/logos/discourse.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "circle": {
+  "logo": "/logos/circle.svg",
+  "color": "#8669AE",
+  "source": "simpleicons"
+ },
+ "google-workspace": {
+  "logo": "/logos/google-workspace.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "google-docs": {
+  "logo": "/logos/google-docs.svg",
+  "color": "#4285F4",
+  "source": "simpleicons"
+ },
+ "libreoffice": {
+  "logo": "/logos/libreoffice.svg",
+  "color": "#18A303",
+  "source": "simpleicons"
+ },
+ "onlyoffice": {
+  "logo": "/logos/onlyoffice.svg",
+  "color": "#444444",
+  "source": "simpleicons"
+ },
+ "notion": {
+  "logo": "/logos/notion.svg",
+  "color": "#000000",
+  "source": "devicon"
+ },
+ "trello": {
+  "logo": "/logos/trello.svg",
+  "color": "#0052CC",
+  "source": "devicon"
+ },
+ "asana": {
+  "logo": "/logos/asana.svg",
+  "color": "#F06A6A",
+  "source": "simpleicons"
+ },
+ "obsidian": {
+  "logo": "/logos/obsidian.svg",
+  "color": "#7C3AED",
+  "source": "simpleicons"
+ },
+ "evernote": {
+  "logo": "/logos/evernote.svg",
+  "color": "#00A82D",
+  "source": "simpleicons"
+ },
+ "joplin": {
+  "logo": "/logos/joplin.svg",
+  "color": "#1071D3",
+  "source": "simpleicons"
+ },
+ "amazon-web-services": {
+  "logo": "/logos/amazon-web-services.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "microsoft-azure": {
+  "logo": "/logos/microsoft-azure.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "google-cloud": {
+  "logo": "/logos/google-cloud.svg",
+  "color": "#4285F4",
+  "source": "devicon"
+ },
+ "docker": {
+  "logo": "/logos/docker.svg",
+  "color": "#6172FF",
+  "source": "devicon"
+ },
+ "kubernetes": {
+  "logo": "/logos/kubernetes.svg",
+  "color": "#326CE5",
+  "source": "devicon"
+ },
+ "jenkins": {
+  "logo": "/logos/jenkins.svg",
+  "color": "#D24939",
+  "source": "devicon"
+ },
+ "github-actions": {
+  "logo": "/logos/github-actions.svg",
+  "color": "#2088FF",
+  "source": "devicon"
+ },
+ "terraform": {
+  "logo": "/logos/terraform.svg",
+  "color": "#844FBA",
+  "source": "devicon"
+ },
+ "ansible": {
+  "logo": "/logos/ansible.svg",
+  "color": "#EE0000",
+  "source": "devicon"
+ },
+ "gitlab-ci-cd": {
+  "logo": "/logos/gitlab-ci-cd.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "circleci": {
+  "logo": "/logos/circleci.svg",
+  "color": "#343434",
+  "source": "devicon"
+ },
+ "grafana": {
+  "logo": "/logos/grafana.svg",
+  "color": "#F46800",
+  "source": "devicon"
+ },
+ "prometheus": {
+  "logo": "/logos/prometheus.svg",
+  "color": "#E6522C",
+  "source": "devicon"
+ },
+ "datadog": {
+  "logo": "/logos/datadog.svg",
+  "color": "#632CA6",
+  "source": "devicon"
+ },
+ "mysql": {
+  "logo": "/logos/mysql.svg",
+  "color": "#4479A1",
+  "source": "devicon"
+ },
+ "postgresql": {
+  "logo": "/logos/postgresql.svg",
+  "color": "#4169E1",
+  "source": "devicon"
+ },
+ "mongodb": {
+  "logo": "/logos/mongodb.svg",
+  "color": "#47A248",
+  "source": "devicon"
+ },
+ "sqlite": {
+  "logo": "/logos/sqlite.svg",
+  "color": "#003B57",
+  "source": "devicon"
+ },
+ "redis": {
+  "logo": "/logos/redis.svg",
+  "color": "#FF4438",
+  "source": "devicon"
+ },
+ "firebase": {
+  "logo": "/logos/firebase.svg",
+  "color": "#DD2C00",
+  "source": "devicon"
+ },
+ "supabase": {
+  "logo": "/logos/supabase.svg",
+  "color": "#3FCF8E",
+  "source": "devicon"
+ },
+ "pgadmin": {
+  "logo": "/logos/pgadmin.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "mongodb-compass": {
+  "logo": "/logos/mongodb-compass.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "metabase": {
+  "logo": "/logos/metabase.svg",
+  "color": "#509EE3",
+  "source": "devicon"
+ },
+ "android-studio": {
+  "logo": "/logos/android-studio.svg",
+  "color": "#3DDC84",
+  "source": "devicon"
+ },
+ "flutter": {
+  "logo": "/logos/flutter.svg",
+  "color": "#02569B",
+  "source": "devicon"
+ },
+ "react-native": {
+  "logo": "/logos/react-native.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "kotlin": {
+  "logo": "/logos/kotlin.svg",
+  "color": "#7F52FF",
+  "source": "devicon"
+ },
+ "swift": {
+  "logo": "/logos/swift.svg",
+  "color": "#F05138",
+  "source": "devicon"
+ },
+ "xcode": {
+  "logo": "/logos/xcode.svg",
+  "color": "#147EFB",
+  "source": "devicon"
+ },
+ "expo": {
+  "logo": "/logos/expo.svg",
+  "color": "#1C2024",
+  "source": "devicon"
+ },
+ "browserstack": {
+  "logo": "/logos/browserstack.svg",
+  "color": null,
+  "source": "devicon"
+ },
+ "appium": {
+  "logo": "/logos/appium.svg",
+  "color": "#EE376D",
+  "source": "simpleicons"
+ },
+ "google-chrome": {
+  "logo": "/logos/google-chrome.svg",
+  "color": "#4285F4",
+  "source": "devicon"
+ },
+ "mozilla-firefox": {
+  "logo": "/logos/mozilla-firefox.svg",
+  "color": "#FF7139",
+  "source": "devicon"
+ },
+ "brave": {
+  "logo": "/logos/brave.svg",
+  "color": "#FB542B",
+  "source": "simpleicons"
+ },
+ "opera": {
+  "logo": "/logos/opera.svg",
+  "color": "#FF1B2D",
+  "source": "devicon"
+ },
+ "tor-browser": {
+  "logo": "/logos/tor-browser.svg",
+  "color": "#7D4698",
+  "source": "simpleicons"
+ },
+ "vivaldi": {
+  "logo": "/logos/vivaldi.svg",
+  "color": "#EF3939",
+  "source": "simpleicons"
+ },
+ "ublock-origin": {
+  "logo": "/logos/ublock-origin.svg",
+  "color": "#800000",
+  "source": "simpleicons"
+ },
+ "chrome-web-store": {
+  "logo": "/logos/chrome-web-store.svg",
+  "color": "#4285F4",
+  "source": "simpleicons"
+ },
+ "bitwarden": {
+  "logo": "/logos/bitwarden.svg",
+  "color": "#175DDC",
+  "source": "simpleicons"
+ },
+ "1password": {
+  "logo": "/logos/1password.svg",
+  "color": "#145FE4",
+  "source": "simpleicons"
+ },
+ "keepassxc": {
+  "logo": "/logos/keepassxc.svg",
+  "color": "#6CAC4D",
+  "source": "simpleicons"
+ },
+ "freecodecamp": {
+  "logo": "/logos/freecodecamp.svg",
+  "color": "#0A0A23",
+  "source": "simpleicons"
+ },
+ "the-odin-project": {
+  "logo": "/logos/the-odin-project.svg",
+  "color": "#A9792B",
+  "source": "simpleicons"
+ },
+ "codecademy": {
+  "logo": "/logos/codecademy.svg",
+  "color": "#1F4056",
+  "source": "simpleicons"
+ },
+ "tryhackme": {
+  "logo": "/logos/tryhackme.svg",
+  "color": "#212C42",
+  "source": "simpleicons"
+ },
+ "coursera": {
+  "logo": "/logos/coursera.svg",
+  "color": "#0056D2",
+  "source": "simpleicons"
+ },
+ "edx": {
+  "logo": "/logos/edx.svg",
+  "color": "#02262B",
+  "source": "simpleicons"
+ },
+ "mdn-web-docs": {
+  "logo": "/logos/mdn-web-docs.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "w3schools": {
+  "logo": "/logos/w3schools.svg",
+  "color": "#04AA6D",
+  "source": "simpleicons"
+ },
+ "khan-academy": {
+  "logo": "/logos/khan-academy.svg",
+  "color": "#14BF96",
+  "source": "simpleicons"
+ },
+ "udemy": {
+  "logo": "/logos/udemy.svg",
+  "color": "#A435F0",
+  "source": "simpleicons"
+ },
+ "comptia": {
+  "logo": "/logos/comptia.svg",
+  "color": "#C8202F",
+  "source": "simpleicons"
+ },
+ "google-scholar": {
+  "logo": "/logos/google-scholar.svg",
+  "color": "#4285F4",
+  "source": "simpleicons"
+ },
+ "arxiv": {
+  "logo": "/logos/arxiv.svg",
+  "color": "#B31B1B",
+  "source": "simpleicons"
+ },
+ "files": {
+  "logo": "/logos/files.svg",
+  "color": "#4285F4",
+  "source": "simpleicons"
+ },
+ "7-zip": {
+  "logo": "/logos/7-zip.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "duplicati": {
+  "logo": "/logos/duplicati.svg",
+  "color": "#1E3A8A",
+  "source": "simpleicons"
+ },
+ "dropbox": {
+  "logo": "/logos/dropbox.svg",
+  "color": "#0061FF",
+  "source": "simpleicons"
+ },
+ "mega": {
+  "logo": "/logos/mega.svg",
+  "color": "#D9272E",
+  "source": "simpleicons"
+ },
+ "audacity": {
+  "logo": "/logos/audacity.svg",
+  "color": "#0000CC",
+  "source": "simpleicons"
+ },
+ "logic-pro": {
+  "logo": "/logos/logic-pro.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "lmms": {
+  "logo": "/logos/lmms.svg",
+  "color": "#10B146",
+  "source": "simpleicons"
+ },
+ "garageband": {
+  "logo": "/logos/garageband.svg",
+  "color": "#000000",
+  "source": "simpleicons"
+ },
+ "spotify": {
+  "logo": "/logos/spotify.svg",
+  "color": "#1ED760",
+  "source": "simpleicons"
+ },
+ "apple-music": {
+  "logo": "/logos/apple-music.svg",
+  "color": "#FA243C",
+  "source": "simpleicons"
+ },
+ "soundcloud": {
+  "logo": "/logos/soundcloud.svg",
+  "color": "#FF5500",
+  "source": "simpleicons"
+ },
+ "youtube-music": {
+  "logo": "/logos/youtube-music.svg",
+  "color": "#FF0000",
+  "source": "simpleicons"
+ },
+ "ccleaner": {
+  "logo": "/logos/ccleaner.svg",
+  "color": "#CB2D29",
+  "source": "simpleicons"
+ },
+ "msi-afterburner": {
+  "logo": "/logos/msi-afterburner.svg",
+  "color": "#FF0000",
+  "source": "simpleicons"
+ },
+ "nvidia-app": {
+  "logo": "/logos/nvidia-app.svg",
+  "color": "#76B900",
+  "source": "simpleicons"
+ },
+ "virtualbox": {
+  "logo": "/logos/virtualbox.svg",
+  "color": "#2F61B4",
+  "source": "simpleicons"
+ },
+ "qemu": {
+  "logo": "/logos/qemu.svg",
+  "color": "#FF6600",
+  "source": "simpleicons"
+ },
+ "teamviewer": {
+  "logo": "/logos/teamviewer.svg",
+  "color": "#050A52",
+  "source": "simpleicons"
+ },
+ "rustdesk": {
+  "logo": "/logos/rustdesk.svg",
+  "color": "#024EFF",
+  "source": "simpleicons"
+ }
+}
